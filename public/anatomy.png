@@ -1,0 +1,11 @@
+<!-- This is a placeholder for the anatomy image -->
+<!-- Users should replace this with their actual anatomy diagram -->
+<svg width="400" height="600" xmlns="http://www.w3.org/2000/svg">
+  <rect width="400" height="600" fill="#f3f4f6"/>
+  <text x="200" y="300" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" fill="#6b7280">
+    Replace with anatomy.png
+  </text>
+  <text x="200" y="330" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#9ca3af">
+    (Front and back muscle diagram)
+  </text>
+</svg>
